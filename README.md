@@ -141,9 +141,7 @@ Array.from(document.querySelectorAll('table tr')).slice(1).map(tr =>
 ```bash
 playwright-cli goto "https://jxgl.hainanu.edu.cn/jsxsd/xxwcqk/xxwcqkOnkcxz.do?resource=gotoXxwcqkqr"
 ```
-
-或者在主页菜单中点击：
-> **学籍成绩 → 我的成绩 → 学习完成情况(性质)**
+(该页面入口被隐藏了！)
 
 ### 3.2 数据格式说明
 
